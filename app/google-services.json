@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "176505088640",
+    "project_id": "taskplink",
+    "storage_bucket": "taskplink.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:176505088640:android:c51939a0c764490c3c9465",
+        "android_client_info": {
+          "package_name": "com.ttaaskplilinkk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCasekk9qA5gGq-9qMuBpHGSgqrCAPAjfI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
