@@ -28,7 +28,7 @@ const SettingScreen = ({ navigation }) => {
 
   return (
     <ImageBackground
-      source={require('../../assets/history/background.png')}
+      source={require('../../assets/newElements/bg2.png')}
       style={styles.background}
     >
       <Header navigation={navigation} title={'Settings'} />

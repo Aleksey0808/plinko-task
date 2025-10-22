@@ -53,7 +53,7 @@ const PreviewScreen = ({ navigation }) => {
 
   return (
   <ImageBackground
-        source={require('../../assets/welcome/background.png')}
+        source={require('../../assets/newElements/loading.png')}
         style={styles.backgroundImg}
       >
         <View style={styles.progressContainer}>
@@ -61,8 +61,8 @@ const PreviewScreen = ({ navigation }) => {
             progress={progress} 
             width={300} 
             height={12}
-            color="#0b36b8" 
-            unfilledColor="#8e0bb8" 
+            color="#1cb80bff" 
+            unfilledColor="#0bb2b8ff" 
             borderWidth={3} 
             borderColor='#e95d22'
             borderRadius={20} 

@@ -61,7 +61,7 @@ const styles = StyleSheet.create({
   },
   modalContent: {
     width: '80%',
-    backgroundColor: 'rgba(5, 1, 100, 0.9)',
+    backgroundColor: '#171717',
     borderRadius: 12,
     borderWidth: 2,
     borderColor: '#fff',

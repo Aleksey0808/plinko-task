@@ -21,12 +21,12 @@ const HistoryScreen = ({ navigation }) => {
   const fonts = useFont();
 
   const ballImages = [
-    {id: 1, image: require('../../assets/history/ball1.png')},
-    {id: 2, image: require('../../assets/history/ball2.png')},
-    {id: 3, image: require('../../assets/history/ball3.png')},
-    {id: 4, image: require('../../assets/history/ball4.png')},
-    {id: 5, image: require('../../assets/history/ball5.png')},
-    {id: 6, image: require('../../assets/history/ball6.png')},
+    {id: 1, image: require('../../assets/newHistory/ball1.png')},
+    {id: 2, image: require('../../assets/newHistory/ball2.png')},
+    {id: 3, image: require('../../assets/newHistory/ball3.png')},
+    {id: 4, image: require('../../assets/newHistory/ball4.png')},
+    {id: 5, image: require('../../assets/newHistory/ball5.png')},
+    {id: 6, image: require('../../assets/newHistory/ball6.png')},
   ]
 
   const historyTasks = Object.keys(tasks).reduce((acc, categoryKey) => {
@@ -66,7 +66,7 @@ const HistoryScreen = ({ navigation }) => {
 
   return (
     <ImageBackground
-      source={require('../../assets/history/background.png')}
+      source={require('../../assets/newElements/bg3.png')}
       style={styles.background}
     >
       <Header navigation={navigation} title={'History'} />

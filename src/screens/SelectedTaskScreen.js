@@ -26,28 +26,28 @@ const SelectedTaskScreen = ({ navigation, route }) => {
   const imageBoard = () => {
     if (title === 'Work') {
       return {
-        board: require('../../assets/selectedTask/board1.png'),
-        ball: require('../../assets/selectedTask/ball1.png'),
+        board: require('../../assets/selectedTaskNew/board1.png'),
+        ball: require('../../assets/selectedTaskNew/ball1.png'),
       };
     } else if (title === 'Health') {
       return {
-        board: require('../../assets/selectedTask/board2.png'),
-        ball: require('../../assets/selectedTask/ball2.png'),
+        board: require('../../assets/selectedTaskNew/board2.png'),
+        ball: require('../../assets/selectedTaskNew/ball2.png'),
       };
     } else if (title === 'Home') {
       return {
-        board: require('../../assets/selectedTask/board3.png'),
-        ball: require('../../assets/selectedTask/ball3.png'),
+        board: require('../../assets/selectedTaskNew/board3.png'),
+        ball: require('../../assets/selectedTaskNew/ball3.png'),
       };
     } else if (title === 'Study') {
       return {
-        board: require('../../assets/selectedTask/board4.png'),
-        ball: require('../../assets/selectedTask/ball4.png'),
+        board: require('../../assets/selectedTaskNew/board4.png'),
+        ball: require('../../assets/selectedTaskNew/ball4.png'),
       };
     } else {
       return {
-        board: require('../../assets/selectedTask/board5.png'),
-        ball: require('../../assets/selectedTask/ball5.png'),
+        board: require('../../assets/selectedTaskNew/board5.png'),
+        ball: require('../../assets/selectedTaskNew/ball5.png'),
       };
     }
   };
@@ -94,7 +94,7 @@ const SelectedTaskScreen = ({ navigation, route }) => {
 
   return (
     <ImageBackground
-      source={require('../../assets/task/background.png')}
+      source={require('../../assets/newElements/bg1.png')}
       style={styles.background}
     >
       <Header navigation={navigation} />
@@ -119,18 +119,21 @@ const SelectedTaskScreen = ({ navigation, route }) => {
           <Image
             source={
               randomTask?.completed
-                ? require('../../assets/selectedTask/doneOn.png')
-                : require('../../assets/selectedTask/doneOff.png')
+                ? require('../../assets/newElements/doneOn.png')
+                : require('../../assets/newElements/doneOff.png')
             }
           />
         </TouchableOpacity>
         <TouchableOpacity
           style={styles.buttonTask}
           onPress={() => {
-            navigation.navigate('Task', { type: false });
+            navigation.navigate('Home', { type: false });
           }}
         >
-          <Image source={require('../../assets/selectedTask/buttonTask.png')} />
+          <Text style={[styles.textButton, {fontFamily: fonts.regular }]}>Get new task </Text>
+          <Image 
+          style={{position: 'absolute'}}
+          source={require('../../assets/newElements/button.png')} />
         </TouchableOpacity>
       </SafeAreaView>
     </ImageBackground>
@@ -178,7 +181,16 @@ const styles = StyleSheet.create({
     marginTop: 20,
   },
   buttonTask: {
+    alignItems: 'center',
+    justifyContent: 'center',
     marginTop: 40,
+  },
+  textButton: {
+    fontSize: 24,
+    color: '#fff',
+    textAlign: 'center',
+    zIndex: 999,
+    marginBottom: 4,
   },
 });
 

@@ -19,7 +19,7 @@ const WelcomeScreen = ({ navigation }) => {
 
   const stepsData = [
     {
-      title: require('../../assets/welcome/title1.png'),
+      title: require('../../assets/newElements/title.png'),
       text: (
             <>
               Turn everyday tasks into a playful surprise. {'\n\n'} 
@@ -59,7 +59,7 @@ const WelcomeScreen = ({ navigation }) => {
 
   return (
       <ImageBackground
-        source={require('../../assets/welcome/background.png')}
+        source={require('../../assets/newElements/welcome.png')}
         style={styles.backgroundImg}
       >
       <SafeAreaView style={styles.container}>

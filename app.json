@@ -1,24 +1,26 @@
 {
   "expo": {
-    "name": "TaskPlink",
-    "slug": "taskplink",
+    "name": "Crown Green Task",
+    "slug": "crowngreentask",
+    "scheme": "crowngreentask",
     "version": "1.0.0",
     "orientation": "default",
-    "icon": "./assets/logoIos.png",
+    "icon": "./assets/newLogoIos.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
-      "image": "./assets/logoIos.png",
+      "image": "./assets/newLogoIos.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
     "ios": {
       "supportsTablet": false,
-      "googleServicesFile": "./app/GoogleService-Info.plist",
       "infoPlist": {
-        "NSUserTrackingUsageDescription": "This app does not collect or share personal data. Tracking permissions may be requested by third-party libraries such as Firebase and AppsFlyer for attribution or analytics purposes.",
-        "NSLocationWhenInUseUsageDescription": "This app does not use location services, but third-party libraries like Firebase and AppsFlyer may request this permission to improve performance or functionality.",
-        "NSLocationAlwaysAndWhenInUseUsageDescription": "This app does not access your location. Location permissions may be requested by integrated libraries like Firebase and AppsFlyer but are not used directly by this app.",
+          "NSPhotoLibraryUsageDescription": "This app requires access to your photo library to upload and display images.",
+          "NSPhotoLibraryAddUsageDescription": "This app requires permission to save images to your photo library.",
+          "NSCameraUsageDescription": "This app requires access to your camera to take photos.",
+          "NSLocationWhenInUseUsageDescription": "This app does not use location services, but third-party libraries like AppsFlyer or Firebase may request this permission to improve performance or functionality.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "This app does not access your location. Location permissions may be requested by integrated libraries (e.g., AppsFlyer) but are not used directly by this app.",
         "SKAdNetworkItems": [
           {
             "SKAdNetworkIdentifier": "v9wttpbfk9.skadnetwork"
@@ -36,36 +38,31 @@
       },
       "bundleIdentifier": "com.ttaaskplilinkk",
       "associatedDomains": [
-        "taskplink.onelink.me"
+        "crowngreentask.onelink.me"
       ]
     },
     "android": {
       "workflow": "managed",
       "adaptiveIcon": {
-        "foregroundImage": "./assets/logoIos.png",
+        "foregroundImage": "./assets/newLogoIos.png",
         "backgroundColor": "#ffffff"
       },
       "package": "com.ttaaskplilinkk",
       "permissions": [
-        "com.google.android.gms.permission.AD_ID"
-      ],
-      "googleServicesFile": "./app/google-services.json"
+        "com.google.android.gms.permission.AD_ID",
+        "android.permission.CAMERA",
+        "android.permission.INTERNET",
+        "android.permission.RECORD_AUDIO"
+      ]
     },
     "web": {
-      "favicon": "./assets/logoIos.png"
+      "favicon": "./assets/newLogoIos.png"
     },
     "plugins": [
-      "@react-native-firebase/app",
       [
         "onesignal-expo-plugin",
         {
           "mode": "production"
-        }
-      ],
-      [
-        "expo-tracking-transparency",
-        {
-          "userTrackingPermission": "This identifier will be used to deliver personalized ads to you."
         }
       ],
       [
@@ -78,50 +75,30 @@
             "enableBitcode": false
           },
           "android": {
-            "enableProguardInReleaseBuilds": true,
-            "extraGradlePlugins": {
-              "com.google.gms.google-services": "4.4.2"
-            },
-            "extraAppGradlePlugins": [
-              "com.google.gms.google-services"
-            ],
-            "extraDependencies": [
-              "implementation platform('com.google.firebase:firebase-bom:33.3.0')",
-              "implementation 'com.google.firebase:firebase-analytics'"
-            ]
+            "enableProguardInReleaseBuilds": true
           }
         }
-      ],
-      "react-native-appsflyer"
+      ]
     ],
     "extra": {
       "eas": {
-        "projectId": "1435e22d-b727-4fce-a8c5-a12c19b4f32c",
+        "projectId": "",
         "build": {
           "experimental": {
             "ios": {
               "appExtensions": [
-                {
-                  "targetName": "OneSignalNotificationServiceExtension",
-                  "bundleIdentifier": "com.ttaaskplilinkk.OneSignalNotificationServiceExtension",
-                  "entitlements": {
-                    "com.apple.security.application-groups": [
-                      "group.com.ttaaskplilinkk.onesignal"
-                    ]
-                  }
-                }
               ]
             }
           }
         }
       }
     },
-    "runtimeVersion": "1.0.1",
+    "runtimeVersion": "1.0.2",
     "updates": {
       "requestHeaders": {
-        "expo-channel-name": "taskplink"
+        "expo-channel-name": "crowngreentask"
       },
-      "url": "https://u.expo.dev/1435e22d-b727-4fce-a8c5-a12c19b4f32c"
+      "url": ""
     }
   }
 }

@@ -5,27 +5,27 @@ workflows:
     max_build_duration: 120
     instance_type: mac_mini_m2
     integrations: 
-      app_store_connect: TaskPlink      
+      app_store_connect: CrownGreenTask       
     environment: 
       ios_signing:         
         distribution_type: app_store
         bundle_identifier: com.ttaaskplilinkk
       vars:
         APP_STORE_APPLE_ID: "coret34@grannis-inc.xyz"
-        APP_STORE_CONNECT_API_PRIVATE_KEY: "MIGTAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBHkwdwIBAQQgFrjaQ6g0LuecIN6rzWW/dS371vMNLDJTFe11JgTnm16gCgYIKoZIzj0DAQehRANCAAQ+SiKSGYg4W6DSx8SrjUm/x08uL+zFoGCozqyOOZtMyf/FImH8X3FqeI3q6GqJQguwU9RdClQUpuv8YkcwDIhX"
-        APP_STORE_CONNECT_API_KEY_ID: "4RMDJMWYMN"
+        APP_STORE_CONNECT_API_PRIVATE_KEY: "MIGTAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBHkwdwIBAQQg80OHimpklafZIaIyDrCcv9ZcdAQwp6BiwDxa6Qvr1t6gCgYIKoZIzj0DAQehRANCAAQsVWS8EcrQ7scwvncjOHGdZRhFn8aXXDnzWzv59Vm6KswZszXseK+91jvkMBHr6aVAhwHdt6/zp4ZofjpgFGFQ"
+        APP_STORE_CONNECT_API_KEY_ID: "87YDCZL9CY"
         BUNDLE_ID: "com.ttaaskplilinkk"
-        XCODE_WORKSPACE: "TaskPlink.xcworkspace"
-        XCODE_SCHEME: "TaskPlink"
+        XCODE_WORKSPACE: "CrownGreenTask.xcworkspace"
+        XCODE_SCHEME: "CrownGreenTask"
       xcode: latest
       cocoapods: default
     scripts:
       - name: Install npm dependencies
         script: |
           npm install
-      - name: Run Expo Prebuild
-        script: |
-          npx expo prebuild --platform ios
+      # - name: Run Expo Prebuild
+      #   script: |
+      #     npx expo prebuild --platform ios
       - name: Install CLI for React Native bundle
         script: |
           npm install --save-dev @react-native-community/cli
@@ -60,10 +60,10 @@ workflows:
       - name: Copy entitlements files
         script: |
           echo "Copying entitlements files..."
-          cp TaskPlink.entitlements ios/TaskPlink/TaskPlink.entitlements
+          cp CrownGreenTask.entitlements ios/CrownGreenTask/CrownGreenTask.entitlements
           cp OneSignalNotificationServiceExtension.entitlements ios/OneSignalNotificationServiceExtension/OneSignalNotificationServiceExtension.entitlements
           echo "Copied entitlements files:"
-          ls -l ios/TaskPlink/TaskPlink.entitlements
+          ls -l ios/CrownGreenTask/CrownGreenTask.entitlements
           ls -l ios/OneSignalNotificationServiceExtension/OneSignalNotificationServiceExtension.entitlements
       - name: Set Info.plist values
         script: |
@@ -76,7 +76,7 @@ workflows:
         script: |
           cd $CM_BUILD_DIR/ios
           LATEST_BUILD_NUMBER=$(app-store-connect get-latest-app-store-build-number "$APP_STORE_APPLE_ID")
-          agvtool new-version -all 1
+          agvtool new-version -all 2
       - name: Build ipa for distribution
         script: |
           xcode-project build-ipa \
